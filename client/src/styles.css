@@ -1,0 +1,115 @@
+* { box-sizing: border-box; 
+}
+body { margin: 0; 
+    font-family: system-ui, sans-serif; 
+    background: #eef3f1; 
+    color: #14302b; 
+}
+header { position: sticky; 
+    top: 0; display: flex; 
+    flex-wrap: wrap; 
+    gap: 1rem; 
+    align-items: center; 
+    padding: 1rem; 
+    background: #14433a; 
+    color: #fff; 
+}
+h1 { margin: 0; 
+    font-size: 1.4rem; 
+}
+h2 { font-size: 1.2rem; 
+}
+input { flex: 1; 
+    min-width: 12rem; 
+    padding: .6rem .8rem; 
+    font: inherit;
+     border: 0; 
+     border-radius: 6px; 
+    }
+button {
+    font: inherit; 
+    padding: .5rem .8rem; 
+    border: 1px solid #9db5ae; 
+    border-radius: 6px; 
+    background: #fff; 
+    color: inherit; 
+    cursor: pointer; 
+}
+button.primary { background: #ffc63d;
+     border-color: #ffc63d; 
+     color: #14301c; 
+     font-weight: 600; 
+    }
+button:disabled { 
+    opacity: .5; 
+    cursor: default;
+}
+:focus-visible { outline: 3px solid #e08a00;
+     outline-offset: 2px; 
+    }
+.grid { display: grid; 
+    grid-template-columns: 
+    repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); 
+    gap: 1rem; padding: 1rem; 
+}
+.card { display: flex; 
+    flex-direction: column; 
+    gap: .6rem; 
+    padding: .8rem; 
+    background: #fff; 
+    border-radius: 10px; 
+}
+.preview { display: flex; 
+    flex-direction: column; 
+    flex: 1; border: 0; 
+    padding: 0; 
+}
+img { max-width: 100%; 
+}
+.preview img { width: 100%; 
+    aspect-ratio: 1; 
+    object-fit: contain;
+ }
+.status, .error { padding: 1rem; 
+    margin: 0;
+ }
+.error { color: #a11d1d;
+     background: #fde8e8;
+    
+    }
+dialog { border: 0; 
+    color: inherit; 
+    padding: 1rem; 
+}
+dialog::backdrop { background: rgb(10 30 25 / .5);
+ }
+.modal { width: min(92vw, 28rem); 
+    border-radius: 10px; 
+    display: none; 
+}
+
+.modal[open] { display: grid; 
+    gap: .6rem; 
+}
+.drawer { margin: 0 0 0 auto; 
+    width: min(100%, 25rem); 
+    height: 100dvh; 
+    max-height: 100dvh; 
+}
+.row { display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: .5rem; 
+}
+.item { display: grid; 
+    grid-template-columns: 5rem 1fr; 
+    gap: .8rem; 
+    padding: .8rem 0; 
+    border-bottom: 1px solid #d5e0dd; 
+}
+.item p { margin: 0 0 .4rem; 
+}
+.item .row { justify-content: flex-start;
+ }
+.total { font-weight: 700; font-size: 1.2rem; 
+}
