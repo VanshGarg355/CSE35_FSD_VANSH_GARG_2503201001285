@@ -1,9 +1,9 @@
 * { box-sizing: border-box; 
 }
 body { margin: 0; 
-    font-family: system-ui, sans-serif; 
-    background: #eef3f1; 
-    color: #14302b; 
+    font-family: Arial, Helvetica, sans-serif; 
+    background: #88dfbc; 
+    color: rgb(15, 19, 58); 
 }
 header { position: sticky; 
     top: 0; display: flex; 
@@ -11,7 +11,7 @@ header { position: sticky;
     gap: 1rem; 
     align-items: center; 
     padding: 1rem; 
-    background: #14433a; 
+    background: rgb(98, 65, 232); 
     color: #fff; 
 }
 h1 { margin: 0; 
@@ -19,8 +19,9 @@ h1 { margin: 0;
 }
 h2 { font-size: 1.2rem; 
 }
+
 input { flex: 1; 
-    min-width: 12rem; 
+    min-width: 10rem; 
     padding: .6rem .8rem; 
     font: inherit;
      border: 0; 
@@ -35,7 +36,7 @@ button {
     color: inherit; 
     cursor: pointer; 
 }
-button.primary { background: #ffc63d;
+button.primary { background: #29e038;
      border-color: #ffc63d; 
      color: #14301c; 
      font-weight: 600; 
